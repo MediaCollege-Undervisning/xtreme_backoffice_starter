@@ -9,6 +9,8 @@ Se siderne "Læs mig / stilguide", "Backoffice – Desktop" og "Komponenter".
 
 **API:** Xtreme Fitness-serveren på `http://localhost:3042`.
 
+**Opgaver:** Alle opgaver fra start til slut står i [OPGAVER.md](OPGAVER.md). Sæt `[x]`, når en opgave er løst, og commit.
+
 ## Kom i gang
 
 1. **Klon jeres eget repository** (linket får I af underviseren):
