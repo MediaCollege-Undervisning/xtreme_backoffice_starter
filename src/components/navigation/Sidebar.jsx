@@ -9,4 +9,5 @@
 
    Styling er klar i sidebar.module.css:
      import styles from "./sidebar.module.css";
-   Klasser: sidebar, brand, logo, brandText, nav, section, sectionTitle, link, icon, active */
+   Klasser: sidebar, brand, logo, brandText, nav, section, sectionTitle, link, icon, active
+   <ul> inde i .section styles automatisk. */

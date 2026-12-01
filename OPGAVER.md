@@ -20,12 +20,18 @@ Design: se Figma-linket i [README.md](README.md).
 
 ## 2. Små komponenter (Figma: "Komponenter")
 
+> **Test på forsiden, mens I bygger:** Så snart en komponent virker, så sæt den ind i `main.jsx` under `<h1>`.
+> Prøv den med forskellige props og varianter, fx `<Button variant="outline">Annuller</Button>`
+> og `<Badge variant="green">Aktiv</Badge>`. Så kan I se den i browseren og sammenligne med Figma,
+> før routingen er på plads.
+
 - [ ] 2.1 `Button` med varianterne primary, outline, ghost og danger
 - [ ] 2.2 `Badge` og `Alert`
 - [ ] 2.3 `PageHeader`
 - [ ] 2.4 `Loading`
 - [ ] 2.5 `ErrorMessage`
 - [ ] 2.6 `EmptyState`
+- [ ] 2.7 Alle komponenterne fra afsnit 2 kan ses på forsiden i alle varianter og ligner Figma.
 
 ## 3. Layout og routing
 
@@ -35,6 +41,7 @@ Design: se Figma-linket i [README.md](README.md).
 - [ ] 3.4 `Routes.jsx`: alle adresserne. Erstat `<h1>` i `main.jsx` med jeres routing.
 - [ ] 3.5 `404.jsx` for ukendte adresser
 - [ ] 3.6 Man kan klikke rundt mellem alle (tomme) sider via menuen.
+- [ ] 3.7 Ryd forsiden op: Fjern test-komponenterne fra `main.jsx`, når routingen virker.
 
 ## 4. Hent data fra API'et
 
@@ -56,6 +63,7 @@ Design: se Figma-linket i [README.md](README.md).
 
 - [ ] 6.1 `FormField`, `Input`, `Textarea` og `Select`
 - [ ] 6.2 `ImageInput` med forhåndsvisning af billedet
+- [ ] 6.3 Test felterne på en af jeres sider (fx BlogForm), før I bygger hele formularen.
 
 ## 7. Login
 

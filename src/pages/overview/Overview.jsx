@@ -9,4 +9,5 @@
 
    Styling er klar i overview.module.css:
      import styles from "./overview.module.css";
-   Klasser: stats, statCard, card, statIcon, statValue, statLink, columns, list */
+   Klasser: stats, statCard, card, statIcon, statValue, statLink, columns, list
+   Global klasse: muted (grå tekst). <h2> i .card og <li> i .list styles automatisk. */

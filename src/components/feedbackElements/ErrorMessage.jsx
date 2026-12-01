@@ -6,4 +6,5 @@
 
    Styling er klar i errorMessage.module.css:
      import styles from "./errorMessage.module.css";
-   Klasser: wrapper, card, icon */
+   Klasser: wrapper, card, icon
+   Global klasse: muted (grå tekst). <h2> og <p> inde i .card styles automatisk. */

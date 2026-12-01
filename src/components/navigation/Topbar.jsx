@@ -6,4 +6,5 @@
 
    Styling er klar i topbar.module.css:
      import styles from "./topbar.module.css";
-   Klasser: topbar, crumbs, user, avatar, userText */
+   Klasser: topbar, crumbs, user, avatar, userText
+   Global klasse: muted (grå tekst). <span> inde i .crumbs og .userText styles automatisk. */

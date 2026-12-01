@@ -103,8 +103,14 @@ en klasse, der hedder `.title`, uden at de ødelægger hinanden.
 <NavLink className={({ isActive }) => (isActive ? `${styles.link} ${styles.active}` : styles.link)}>
 ```
 
-**Globale klasser** fra `styles/` (fx tabellen) skrives som almindelig tekst:
-`<div className="table-card">`.
+**Globale klasser** fra `styles/` skrives som almindelig tekst, fx `<div className="table-card">`.
+De globale klasser er:
+- `muted`: grå tekst (fx undertekster og datoer)
+- `visually-hidden`: tekst, der kun læses op af skærmlæsere
+- `table-card`, `table`, `thumb`, `title`, `actions`, `clamp`: tabellen på listesiderne (`table.css`)
+
+Nogle modules styler også elementer **inde i** en klasse, fx `.header h1`.
+Så får `<h1>` inde i `<header className={styles.header}>` automatisk den rigtige størrelse.
 
 ### Fejlsøgning
 

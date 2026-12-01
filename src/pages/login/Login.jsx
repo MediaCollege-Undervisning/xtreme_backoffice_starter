@@ -7,4 +7,5 @@
 
    Styling er klar i login.module.css:
      import styles from "./login.module.css";
-   Klasser: page, intro, logo, line, footer, formSide, card, back */
+   Klasser: page, intro, logo, line, footer, formSide, card, back
+   Global klasse: muted (grå tekst). <h1>/<p> i .intro og <h2> i .card styles automatisk. */

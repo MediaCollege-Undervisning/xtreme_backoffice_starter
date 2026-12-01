@@ -7,4 +7,5 @@
 
    Styling er klar i confirmModal.module.css:
      import styles from "./confirmModal.module.css";
-   Klasser: content, icon, buttons */
+   Klasser: content, icon, buttons
+   Global klasse: muted (grå tekst). <h2> inde i .content styles automatisk. */

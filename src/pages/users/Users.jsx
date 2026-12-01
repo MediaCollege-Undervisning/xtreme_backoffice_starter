@@ -7,4 +7,6 @@
 
    Styling er klar i listPage.module.css:
      import styles from "../listPage.module.css";
-   Klasser: toolbar, noResults, tabs, tab, activeTab, person, avatar */
+   Klasser: toolbar, noResults, tabs, tab, activeTab, person, avatar
+   Globale klasser (styles/table.css): table-card, table, thumb, title, actions, clamp.
+   Desuden: muted (grå tekst) og visually-hidden (tekst kun til skærmlæsere). */
