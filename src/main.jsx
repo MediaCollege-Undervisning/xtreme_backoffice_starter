@@ -1,0 +1,16 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+// Globale styles importeres ÉN gang her - så gælder de i hele appen.
+import "./index.css";
+
+/* main.jsx - indgangen til hele appen.
+
+   Opgave:
+   - Erstat <h1> nedenfor med jeres routing (se Routes.jsx).
+   - Pak <AuthProvider> uden om, når I når til login.
+   - Importér "react-toastify/dist/ReactToastify.css", når I tager toasts i brug. */
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
+    <h1>Xtreme Fitness backoffice</h1>
+  </StrictMode>,
+);

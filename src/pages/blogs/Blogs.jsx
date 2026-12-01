@@ -1,0 +1,13 @@
+/* Blogs - liste over blogindlæg (se Figma: Blogs liste/indlæser/tom/fejl/slet).
+
+   Opgave:
+   - Hent blogs fra API'et (GET /blogs), som I plejer.
+   - Vis Loading, mens de hentes, og ErrorMessage, hvis det fejler.
+   - Vis dem i en tabel (globale klasser fra styles/table.css).
+   - Søgefelt (SearchField + filter()).
+   - EmptyState, når der ingen blogs er.
+   - "Ret" linker til ret-siden. "Slet" åbner ConfirmModal (DELETE /blog/:id).
+
+   Styling er klar i listPage.module.css:
+     import styles from "../listPage.module.css";
+   Klasser: toolbar, noResults, tabs, tab, activeTab, person, avatar */
