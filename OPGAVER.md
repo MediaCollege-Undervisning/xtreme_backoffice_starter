@@ -32,9 +32,10 @@ Design: se Figma-linket i [README.md](README.md).
 ## 1. Opsætning
 
 - [ ] 1.1 Klon jeres repo, kør `npm install` og `npm run dev`. Siden viser "Xtreme Fitness backoffice".
-- [ ] 1.2 Start API'et på `http://localhost:3042`, og tjek at http://localhost:3042/blogs giver data i browseren.
-- [ ] 1.3 Kig i `styles/base/variables.css`, og find farverne og fontene fra Figma.
-- [ ] 1.4 Første commit og push.
+- [ ] 1.2 Tilføj jeres underviser som collaborator på jeres repo på GitHub: **Settings** → **Collaborators** → **Add people** → skriv `AnneLundM` → **Add**.
+- [ ] 1.3 Start API'et på `http://localhost:3042`, og tjek at http://localhost:3042/blogs giver data i browseren.
+- [ ] 1.4 Kig i `styles/base/variables.css`, og find farverne og fontene fra Figma.
+- [ ] 1.5 Første commit og push.
 
 ## 2. Skelettet: routing og layout
 

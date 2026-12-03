@@ -20,10 +20,12 @@ Se siderne "Læs mig / stilguide", "Backoffice – Desktop" og "Komponenter".
    npm install
    npm run dev
    ```
-2. Åbn adressen, som Vite skriver i terminalen (typisk http://localhost:5173).
+2. **Tilføj jeres underviser som collaborator** på GitHub: **Settings** → **Collaborators** →
+   **Add people** → skriv `AnneLundM` → **Add**.
+3. Åbn adressen, som Vite skriver i terminalen (typisk http://localhost:5173).
    Står der "Xtreme Fitness backoffice" med store bogstaver i Teko-skrift? Så virker det.
-3. Start API'et (`mcd_web_xtremefitness_server`) i et andet terminalvindue.
-4. **Commit og push ofte**, fx hver gang noget virker:
+4. Start API'et (`mcd_web_xtremefitness_server`) i et andet terminalvindue.
+5. **Commit og push ofte**, fx hver gang noget virker:
    ```bash
    git add .
    git commit -m "Sidebar med NavLink"
