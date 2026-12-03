@@ -18,14 +18,3 @@
   max-width: 360px;
   margin-bottom: var(--space-sm);
 }
-
-.icon {
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 64px;
-  font-size: 30px;
-  color: var(--color-primary);
-  background-color: var(--color-primary-soft);
-  border-radius: 50%;
-}

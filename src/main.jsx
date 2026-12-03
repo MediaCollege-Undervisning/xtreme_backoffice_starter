@@ -6,10 +6,8 @@ import "./index.css";
 /* main.jsx - indgangen til hele appen.
 
    Opgave:
-   - Mens I bygger komponenterne (OPGAVER.md afsnit 2), så sæt dem ind under <h1>
-     for at se og teste dem med forskellige props. Fjern dem igen, når routingen virker.
-   - Erstat <h1> nedenfor med jeres routing (se Routes.jsx).
-   - Pak <AuthProvider> uden om, når I når til login.
+   - Erstat <h1> nedenfor med jeres routing (se Routes.jsx, opgave 2.1).
+   - Pak <AuthProvider> uden om, når I når til login (opgave 4.1).
    - Importér "react-toastify/dist/ReactToastify.css", når I tager toasts i brug. */
 createRoot(document.getElementById("root")).render(
   <StrictMode>

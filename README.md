@@ -48,7 +48,7 @@ src/
 │   ├── layouts/             BackofficeLayout (Sidebar + Topbar + siden)
 │   ├── navigation/          Sidebar, Topbar
 │   ├── forms/               FormField, Input, Textarea, Select, ImageInput
-│   ├── feedbackElements/    ErrorMessage
+│   ├── icon/                icons.js (alle ikoner samlet) + Icon (ikon i farvet cirkel)
 │   └── alert, badge, button, confirmModal, emptyState,
 │       loading, modal, pageHeader, searchField
 ├── pages/                   én mappe pr. side

@@ -10,17 +10,6 @@
   font-size: 32px;
 }
 
-.icon {
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  font-size: 26px;
-  color: var(--color-error);
-  background-color: var(--color-error-soft);
-  border-radius: 50%;
-}
-
 .buttons {
   display: flex;
   gap: var(--space-sm);

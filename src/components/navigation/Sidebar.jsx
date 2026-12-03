@@ -1,6 +1,6 @@
 /* Sidebar - den sorte menu til venstre.
 
-   Opgave:
+   Opgave (kræver at routeren er sat op, opgave 2.1):
    - Logo øverst.
    - Læg menupunkterne i et array ({ to, label, icon }) og lav dem med map().
    - Brug NavLink, og giv det aktive punkt en anden klasse
