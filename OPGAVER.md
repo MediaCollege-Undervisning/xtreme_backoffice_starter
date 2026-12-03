@@ -1,6 +1,12 @@
 # Opgaver – Xtreme Fitness backoffice
 
+Fag: **Serverside programmering**
+
 Her er alle opgaverne fra start til slut. Tag dem i rækkefølge, de bygger videre på hinanden.
+
+I bygger en klient til et API, men I skal også forstå serveren: Hvordan et request går fra route til database
+og tilbage som et response med en statuskode. Derfor tester I API'et i Postman, læser serverkoden og
+håndterer fejl ud fra statuskoderne.
 
 ## Sådan arbejder I
 
@@ -36,6 +42,9 @@ Design: se Figma-linket i [README.md](README.md).
 - [ ] 1.3 Start API'et på `http://localhost:3042`, og tjek at http://localhost:3042/blogs giver data i browseren.
 - [ ] 1.4 Kig i `styles/base/variables.css`, og find farverne og fontene fra Figma.
 - [ ] 1.5 Første commit og push.
+- [ ] 1.6 Test API'et i Postman, før I koder mod det. Importér `[mcd]/postman/postman_collection.json` fra API-mappen.
+  Prøv GET `/blogs`, GET `/blog/:id` (med et rigtigt og et forkert id), POST `/auth/signin` og GET `/messages` uden token.
+  Læg mærke til statuskoden (200, 400, 401, 404) og til `status`, `message` og `data` i svaret.
 
 ## 2. Skelettet: routing og layout
 
@@ -64,6 +73,11 @@ når I får brug for dem. Routeren kommer før Sidebar, fordi `NavLink` kun virk
 Først henter I data på Blogs-siden, som I plejer (`useEffect` + `fetch`). Derefter viser jeres underviser
 dataloaders, og I bygger om. Så kan I selv mærke forskellen.
 
+- [ ] 3.0 Læs serveren, før I henter data. Åbn i API-mappen:
+  `lib/routes/blogs/blogs.route.js`, `lib/handlers/blogs/blogs.handler.js` og `lib/db/models/blog.model.mjs`.
+  Skriv med jeres egne ord i en `NOTER.md`, hvad der sker fra request til response:
+  route → handler → database (model) → response med statuskode. Hvilke felter har en blog, og hvilke er påkrævet?
+  - [ ] Commit og push med en sigende besked
 - [ ] 3.1 `settings.jsx`: Brug `serverPath` i stedet for at skrive adressen flere steder.
   - [ ] Commit og push med en sigende besked
 - [ ] 3.2 Hent blogs (GET `/blogs`), som I plejer, og vis dem i en tabel (`table.css`) med `formatDate`. Husk `response.ok`!
@@ -138,6 +152,10 @@ Byg de små komponenter (Figma: "Komponenter") som løsninger på de problemer.
   - [ ] Commit og push med en sigende besked
 - [ ] 5.8 Toasts (react-toastify), når noget er oprettet, rettet eller slettet
   - [ ] Commit og push med en sigende besked
+- [ ] 5.9 Fejl ud fra statuskoden: **401** (ikke logget ind, eller token er udløbet) → log ud og send til login.
+  **404** → "findes ikke"-besked. **500** → "Der skete en fejl på serveren. Prøv igen."
+  Tip: Lad `apiFetch` kaste en fejl med statuskoden, så jeres `errorElement` kan læse den med `useRouteError()`.
+  - [ ] Commit og push med en sigende besked
 
 ## 6. Afslutning
 
@@ -148,4 +166,13 @@ Byg de små komponenter (Figma: "Komponenter") som løsninger på de problemer.
 - [ ] 6.3 Ingen `console.log` og ingen inline styles tilbage
   - [ ] Commit og push med en sigende besked
 - [ ] 6.4 Sammenlign med Figma, og ret de sidste detaljer.
+  - [ ] Commit og push med en sigende besked
+
+## 7. Valgfri udfordring: byg selv på serveren
+
+Til jer, der er færdige før tid. Lav ændringerne i jeres egen kopi af API'et, og test i Postman, før I bruger dem i backoffice.
+
+- [ ] 7.1 Tilføj et nyt felt til blog-modellen, fx `readTime` (læsetid i minutter). Det skal kunne gemmes ved opret og ret, og det skal vises i backoffice.
+  - [ ] Commit og push med en sigende besked
+- [ ] 7.2 Lav et nyt endpoint, fx GET `/stats` med antal blogs, ulæste beskeder, udtalelser og brugere. Lav route og handler efter samme mønster som de andre, og brug det på Oversigt-siden i stedet for fire kald.
   - [ ] Commit og push med en sigende besked

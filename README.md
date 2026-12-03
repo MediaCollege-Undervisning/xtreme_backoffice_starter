@@ -1,5 +1,7 @@
 # Xtreme Fitness – Backoffice (startprojekt)
 
+Fag: **Serverside programmering**
+
 Jeres startprojekt til backoffice-forløbet. **Al CSS'en er færdig**, og mappestrukturen er lavet.
 Alle `.jsx`-filer er tomme. Der står kun en kommentar i hver fil om, hvad I skal bygge.
 Hvordan I løser det, bestemmer I selv. Byg det, som I plejer.
@@ -7,7 +9,8 @@ Hvordan I løser det, bestemmer I selv. Byg det, som I plejer.
 **Design (Figma):** [XtremeFitness – Backoffice (undervisning)](https://www.figma.com/design/SabpLbNUvu9w1u9CAGC4SD/XtremeFitness-%E2%80%93-Backoffice--undervisning-?node-id=0-1)
 Se siderne "Læs mig / stilguide", "Backoffice – Desktop" og "Komponenter".
 
-**API:** Xtreme Fitness-serveren på `http://localhost:3042`.
+**API:** Xtreme Fitness-serveren på `http://localhost:3042`. Test den i Postman med samlingen i API-mappen
+(`[mcd]/postman/postman_collection.json`), før I koder mod den.
 
 **Opgaver:** Alle opgaver fra start til slut står i [OPGAVER.md](OPGAVER.md). Sæt `[x]`, når en opgave er løst, og commit.
 
