@@ -2,6 +2,7 @@
 
    Opgave:
    - Hent brugere fra API'et (GET /users).
+   - Kræver token, når API'et kører med USE_JWT=true (opgave 4.7).
    - Vis rollen med Badge.
    - Ret/slet som på Blogs. Man må ikke kunne slette sig selv.
 

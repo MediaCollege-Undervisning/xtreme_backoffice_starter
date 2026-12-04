@@ -3,7 +3,9 @@
    Opgave:
    - Formular med email og adgangskode (react-hook-form + yup).
    - Kald login fra useAuthContext. Ved succes: gå til /backoffice.
-   - Vis fejl fra API'et (forkert login, eller brugeren er ikke admin) med Alert.
+   - Vis fejl fra API'et (forkert login, eller brugeren er ikke admin). Først som tekst,
+     i opgave 5.3 med Alert.
+   - Brug jeres Input-komponent fra opgave 4.1.
 
    Styling er klar i login.module.css:
      import styles from "./login.module.css";

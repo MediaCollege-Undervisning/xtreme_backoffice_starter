@@ -6,9 +6,10 @@ import "./index.css";
 /* main.jsx - indgangen til hele appen.
 
    Opgave:
-   - Erstat <h1> nedenfor med jeres routing (se Routes.jsx, opgave 2.1).
-   - Pak <AuthProvider> uden om, når I når til login (opgave 4.1).
-   - Importér "react-toastify/dist/ReactToastify.css", når I tager toasts i brug. */
+   - Test jeres Button under <h1>, mens I bygger den (opgave 2.1).
+   - Erstat <h1> nedenfor med jeres routing (se Routes.jsx, opgave 2.2).
+   - Pak <AuthProvider> uden om, når I når til login (opgave 4.2).
+   - Importér "react-toastify/dist/ReactToastify.css", når I tager toasts i brug (opgave 5.8). */
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <h1>Xtreme Fitness backoffice</h1>

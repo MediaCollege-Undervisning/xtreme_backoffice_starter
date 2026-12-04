@@ -4,7 +4,8 @@
    - Hent beskeder fra API'et (GET /messages).
    - Faner/filter: Alle, Ulæste, Læste.
    - Marker som læst/ulæst: PUT /message med { id, status: !status }.
-   - Slet med ConfirmModal. (Admin kan ikke oprette beskeder.)
+   - Slet (ConfirmModal kommer i opgave 5.7). Admin kan ikke oprette beskeder.
+   - Kræver token, når API'et kører med USE_JWT=true (opgave 4.7).
 
    Styling er klar i listPage.module.css:
      import styles from "../listPage.module.css";

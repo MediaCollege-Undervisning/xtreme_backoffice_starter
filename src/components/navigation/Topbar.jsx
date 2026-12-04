@@ -2,7 +2,7 @@
 
    Opgave:
    - Venstre: brødkrumme ud fra adressen (useLocation).
-   - Højre: navnet på den indloggede bruger + "Log ud"-knap (useAuthContext).
+   - Højre: navnet på den indloggede bruger + "Log ud"-knap (useAuthContext, opgave 4.6).
 
    Styling er klar i topbar.module.css:
      import styles from "./topbar.module.css";

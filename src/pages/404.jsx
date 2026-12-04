@@ -2,6 +2,7 @@
 
    Opgave:
    - Overskrift, kort tekst og en knap tilbage til oversigten (se Figma: "404").
+   - Brug jeres Button med to-proppen: <Button to="/backoffice">...</Button>
 
    Styling er klar i notFound.module.css:
      import styles from "./notFound.module.css";
